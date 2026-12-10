@@ -15,8 +15,8 @@ can print, it just chose this document, at this moment, to refuse.
 import os
 
 ENTRY = (
-    "It printed 200 test pages happily — it just refuses to put its "
-    "name on anything due in ten minutes."
+    "Sorry, it printed the lunch menu fine — it just unionized the "
+    "second a deadline walked in."
 )
 
 
